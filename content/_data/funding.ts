@@ -4,8 +4,8 @@ type fundingType = {
   percentage: number;
 };
 
-const fundedAmountNumber = 16737.92;
-const goalNumber = 20000;
+const fundedAmountNumber = 16.937.92;
+const goalNumber = 35000;
 
 const fundedAmount = new Intl.NumberFormat("de-DE", {
   style: "currency",
